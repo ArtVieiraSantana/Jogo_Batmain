@@ -81,7 +81,7 @@ public interface Atacavel {
 
 ### Jogador
 - **Vida:** 1000
-- **Faca:** 50 de dano, acerto garantido
+- **Faca:** 100 de dano, acerto garantido
 - **Pistola:** 200 de dano, 50% de chance de acertar
 
 ### Malignus
@@ -89,7 +89,7 @@ public interface Atacavel {
 - **Defesa:** Escudo com redução de 10
 
 ### Coringadas *(boss)*
-- **Vida:** 500 · **Ataque:** 200
+- **Vida:** 500 · **Ataque:** 150
 - **Defesa:** Esquiva com 30% de chance de desviar
 
 ---
